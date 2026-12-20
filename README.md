@@ -1,4 +1,4 @@
-# Elias Jin
+# Elias
 
 Building practical tools for media workflows, browser automation, and the open web.
 
